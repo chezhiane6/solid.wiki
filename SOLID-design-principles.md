@@ -7,3 +7,7 @@ This repository contains examples of the five SOLID design principles of object-
     Liskov Substitution Principle
     Interface Segregation Principle
     Dependency Inversion Principle
+
+
+https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design
+
