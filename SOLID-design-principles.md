@@ -10,4 +10,4 @@ This repository contains examples of the five SOLID design principles of object-
 
 
 https://scotch.io/bar-talk/s-o-l-i-d-the-first-five-principles-of-object-oriented-design
-
+https://www.javabrahman.com/programming-principles/single-responsibility-principle-with-example-in-java/
